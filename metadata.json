@@ -1,0 +1,5 @@
+{
+  "name": "Vikas Metal Management",
+  "description": "Comprehensive management system for Vikas Metal Casting Company handling orders, production workflow (Core, Moulding, Knockout, Shot Blast, Grinding), dispatch, and payroll analysis.",
+  "requestFramePermissions": []
+}
